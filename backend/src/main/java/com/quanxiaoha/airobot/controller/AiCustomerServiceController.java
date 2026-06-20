@@ -32,6 +32,8 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 import reactor.core.publisher.Flux;
 import com.quanxiaoha.airobot.utils.JsonUtil;
+
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -129,6 +131,11 @@ public class AiCustomerServiceController {
         // 流式输出：每一段文本包装为JSON对象返回
         return chatClientRequestSpec
                 .stream()
-                .content();
+                .content()
+                .map(chunk -> {
+                    Map<String, String> map = new HashMap<>();
+                    map.put("chunk", chunk);
+                    return JsonUtil.toJsonString(map);
+                });
     }
 }
