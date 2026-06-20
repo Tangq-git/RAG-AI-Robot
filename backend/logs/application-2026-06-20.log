@@ -1,0 +1,135 @@
+2026-06-20 08:58:22.558 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 08:58:22.607 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 11452 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 08:58:22.611 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 08:58:24.506 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 08:58:24.525 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 08:58:24.526 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 08:58:24.527 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 08:58:24.596 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 08:58:24.598 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1935 ms
+2026-06-20 08:58:25.789 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@771158fb
+2026-06-20 08:58:25.960 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 08:58:25.971 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 08:58:25.979 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 3.883 seconds (process running for 5.657)
+2026-06-20 09:02:28.327 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 09:02:28.347 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 09:02:33.601 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 09:02:33.649 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 15904 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 09:02:33.654 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 09:02:35.379 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 09:02:35.398 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:02:35.400 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 09:02:35.400 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 09:02:35.474 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 09:02:35.475 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1778 ms
+2026-06-20 09:02:36.601 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@771158fb
+2026-06-20 09:02:36.762 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:02:36.772 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 09:02:36.782 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 3.59 seconds (process running for 4.902)
+2026-06-20 09:06:38.349 [http-nio-8080-exec-3] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20 09:06:38.350 [http-nio-8080-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-20 09:06:38.352 [http-nio-8080-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-20 09:06:38.711 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Starting...
+2026-06-20 09:06:39.096 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - AI-Robot-HikariCP - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@7b60e4bf
+2026-06-20 09:06:39.100 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Start completed.
+2026-06-20 09:09:46.934 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 09:09:46.949 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 09:09:46.954 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown initiated...
+2026-06-20 09:09:46.957 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown completed.
+2026-06-20 09:09:55.086 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 09:09:55.132 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 28920 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 09:09:55.138 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 09:09:56.863 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 09:09:56.882 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:09:56.884 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 09:09:56.885 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 09:09:56.946 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 09:09:56.948 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1758 ms
+2026-06-20 09:09:58.145 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@771158fb
+2026-06-20 09:09:58.364 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:09:58.375 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 09:09:58.384 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 3.705 seconds (process running for 4.986)
+2026-06-20 09:10:12.687 [http-nio-8080-exec-2] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20 09:10:12.688 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-20 09:10:12.689 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-20 09:10:13.094 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Starting...
+2026-06-20 09:10:13.370 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - AI-Robot-HikariCP - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@50bccab8
+2026-06-20 09:10:13.371 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Start completed.
+2026-06-20 09:18:28.537 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 09:18:28.562 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 09:18:28.570 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown initiated...
+2026-06-20 09:18:28.575 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown completed.
+2026-06-20 09:18:37.237 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 09:18:37.281 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 408 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 09:18:37.285 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 09:18:39.130 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 09:18:39.148 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:18:39.151 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 09:18:39.151 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 09:18:39.217 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 09:18:39.219 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1877 ms
+2026-06-20 09:18:40.398 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@771158fb
+2026-06-20 09:18:40.585 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:18:40.599 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 09:18:40.608 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 3.794 seconds (process running for 5.112)
+2026-06-20 09:19:40.152 [http-nio-8080-exec-3] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20 09:19:40.153 [http-nio-8080-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-20 09:19:40.154 [http-nio-8080-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-20 09:19:40.345 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Starting...
+2026-06-20 09:19:40.610 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - AI-Robot-HikariCP - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@64560bac
+2026-06-20 09:19:40.612 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Start completed.
+2026-06-20 09:53:15.297 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 09:53:15.325 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 09:53:15.340 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown initiated...
+2026-06-20 09:53:15.345 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown completed.
+2026-06-20 09:53:28.167 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 09:53:28.211 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 17316 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 09:53:28.216 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 09:53:29.985 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 09:53:30.004 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:53:30.006 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 09:53:30.006 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 09:53:30.075 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 09:53:30.076 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1804 ms
+2026-06-20 09:53:31.442 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@150d80c4
+2026-06-20 09:53:31.633 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 09:53:31.645 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 09:53:31.656 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 3.949 seconds (process running for 5.369)
+2026-06-20 10:19:16.423 [http-nio-8080-exec-2] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20 10:19:16.424 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-20 10:19:16.425 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-20 10:19:16.504 [http-nio-8080-exec-2] INFO  com.quanxiaoha.airobot.service.impl.CustomerServiceImpl - ## 问答文件存储成功, 文件名：湖南科技大学校园知识库.md -> 存储路径：D:\develop\Code\xiaoha-ai-robot\5afb5710-01d8-4a00-8a09-dd75de4dbdf8-湖南科技大学校园知识库.md
+2026-06-20 10:19:16.591 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Starting...
+2026-06-20 10:19:16.853 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - AI-Robot-HikariCP - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@4af1d2a4
+2026-06-20 10:19:16.855 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Start completed.
+2026-06-20 10:20:56.488 [http-nio-8080-exec-7] INFO  com.quanxiaoha.airobot.service.impl.CustomerServiceImpl - ## 问答文件存储成功, 文件名：测试.txt -> 存储路径：D:\develop\Code\xiaoha-ai-robot\19353861-f196-419c-9bff-4ae012ae06d1-测试.txt
+2026-06-20 10:22:23.262 [http-nio-8080-exec-8] INFO  com.quanxiaoha.airobot.service.impl.CustomerServiceImpl - ## 问答文件存储成功, 文件名：2026年上半年英语六级笔试准考证(430302200701100027)(1).pdf -> 存储路径：D:\develop\Code\xiaoha-ai-robot\ba3a29f0-4837-4cf4-8f96-a3a71aedda71-2026年上半年英语六级笔试准考证(430302200701100027)(1).pdf
+2026-06-20 10:35:09.716 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 10:35:09.733 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 10:35:09.741 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown initiated...
+2026-06-20 10:35:09.747 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown completed.
+2026-06-20 10:35:16.914 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-06-20 10:35:16.964 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Starting XiaohaAiRobotSpringbootApplication using Java 21.0.10 with PID 400 (D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend\target\classes started by Tangq in D:\develop\Code\xiaoha-ai-robot\ai-robot_2\backend)
+2026-06-20 10:35:16.969 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - The following 1 profile is active: "dev"
+2026-06-20 10:35:18.911 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-20 10:35:18.940 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-20 10:35:18.942 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-20 10:35:18.943 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-20 10:35:19.031 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-20 10:35:19.033 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2011 ms
+2026-06-20 10:35:20.402 [main] INFO  com.baomidou.mybatisplus.extension.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@150d80c4
+2026-06-20 10:35:20.603 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-20 10:35:20.618 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-20 10:35:20.628 [main] INFO  com.quanxiaoha.airobot.XiaohaAiRobotSpringbootApplication - Started XiaohaAiRobotSpringbootApplication in 4.204 seconds (process running for 5.667)
+2026-06-20 10:35:36.471 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20 10:35:36.471 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-20 10:35:36.473 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-20 10:35:36.556 [http-nio-8080-exec-1] INFO  com.quanxiaoha.airobot.service.impl.CustomerServiceImpl - ## 问答文件存储成功, 文件名：2026年上半年英语六级笔试准考证(430302200701100027)(1).pdf -> 存储路径：D:\develop\Code\xiaoha-ai-robot\219ffc2a-490f-437e-a682-7aeffd2b652a-2026年上半年英语六级笔试准考证(430302200701100027)(1).pdf
+2026-06-20 10:35:36.649 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Starting...
+2026-06-20 10:35:36.884 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - AI-Robot-HikariCP - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@590b00fd
+2026-06-20 10:35:36.886 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Start completed.
+2026-06-20 10:35:36.928 [event-handler-1] INFO  com.quanxiaoha.airobot.event.listener.AiCustomerServiceUploadedListener - ## AiCustomerServiceUploadedEvent:AiCustomerServiceUploadedEvent(filePath=D:\develop\Code\xiaoha-ai-robot\219ffc2a-490f-437e-a682-7aeffd2b652a-2026年上半年英语六级笔试准考证(430302200701100027)(1).pdf)
+2026-06-20 11:07:53.983 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-20 11:07:53.999 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-20 11:07:54.005 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown initiated...
+2026-06-20 11:07:54.008 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - AI-Robot-HikariCP - Shutdown completed.
