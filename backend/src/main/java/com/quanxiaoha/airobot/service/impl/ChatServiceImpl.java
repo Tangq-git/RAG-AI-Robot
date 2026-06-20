@@ -20,6 +20,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
+import java.util.Comparator;
 import java.util.List;
 import java.util.UUID;
 import java.util.stream.Collectors;
@@ -145,5 +146,41 @@ public class ChatServiceImpl implements ChatService {
                 .eq(ChatMessageDO::getChatUuid,uuid));
 
         return Response.success();
+    }
+
+    /**
+     * 查询历史消息
+     *
+     * @param findChatHistoryMessagePageListReqVO
+     * @return
+     */
+    @Override
+    public PageResponse<FindChatHistoryMessagePageListRspVO> findChatHistoryMessagePageList(FindChatHistoryMessagePageListReqVO findChatHistoryMessagePageListReqVO) {
+        // 获取当前页、以及每页需要展示的数据数量
+        Long current = findChatHistoryMessagePageListReqVO.getCurrent();
+        Long size = findChatHistoryMessagePageListReqVO.getSize();
+        String chatId = findChatHistoryMessagePageListReqVO.getChatId();
+
+        // 执行分页查询
+        Page<ChatMessageDO> chatMessageDOPage = chatMessageMapper.selectPageList(current, size, chatId);
+
+        List<ChatMessageDO> chatMessageDOS = chatMessageDOPage.getRecords();
+        // DO 转 VO
+        List<FindChatHistoryMessagePageListRspVO> vos = null;
+        if (CollUtil.isNotEmpty(chatMessageDOS)) {
+            vos = chatMessageDOS.stream()
+                    .map(chatMessageDO -> FindChatHistoryMessagePageListRspVO.builder() // 构建返参 VO 实体类
+                            .id(chatMessageDO.getId())
+                            .chatId(chatMessageDO.getChatUuid())
+                            .content(chatMessageDO.getContent())
+                            .role(chatMessageDO.getRole())
+                            .createTime(chatMessageDO.getCreateTime())
+                            .build())
+                    // 升序排序
+                    .sorted(Comparator.comparing(FindChatHistoryMessagePageListRspVO::getCreateTime))
+                    .collect(Collectors.toList());
+        }
+
+        return PageResponse.success(chatMessageDOPage, vos);
     }
 }

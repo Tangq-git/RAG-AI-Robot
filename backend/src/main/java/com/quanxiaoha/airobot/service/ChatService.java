@@ -24,7 +24,7 @@ public interface ChatService {
      * @param findChatHistoryMessagePageListReqVO
      * @return
      */
-//    PageResponse<FindChatHistoryMessagePageListRspVO> findChatHistoryMessagePageList(FindChatHistoryMessagePageListReqVO findChatHistoryMessagePageListReqVO);
+    PageResponse<FindChatHistoryMessagePageListRspVO> findChatHistoryMessagePageList(FindChatHistoryMessagePageListReqVO findChatHistoryMessagePageListReqVO);
 
     /**
      * 查询历史对话
